@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797992466397,
+  "lastUpdate": 1797992738622,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -528595,6 +528595,40 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic build time (warm, Linux)",
             "value": 0.3176375753666667,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "me@rgrinberg.com",
+            "name": "Rudi Grinberg",
+            "username": "rgrinberg"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "28dbea7591710e5537a31f4fa60fe85154a30de9",
+          "message": "refactor(rpc): inline Versioned_intf into Versioned (#18758)\n\nInline `Dune_rpc.Private.Versioned_intf` into\n`Dune_rpc.Private.Versioned` and delete\n`otherlibs/dune-rpc/versioned_intf.ml`.\n\n`Versioned_intf.S` was only ever instantiated once (for\n`Versioned.Make`), and `Staged` / `registered_procedures` belong\ndirectly on `Versioned`.\n\n- Move `Staged` and `registered_procedures` into `Versioned` and inline\n`Versioned.Make`'s output signature in `versioned.mli`.\n- Update `Dune_rpc.Private.Client` and `Rpc.Server` to reference\n`Versioned.Staged` and `Versioned.registered_procedures`.\n- Use `Method.Version.t` instead of `int` in\n`Types.Version_negotiation.Response` to match `Request`.\n- Drop the redundant `Int.Set.of_list |> Int.Set.to_list` round-trip in\n`Builder.registered_procedures_by_kind`, where version lists are already\nsorted and deduplicated.\n\nSigned-off-by: Rudi Grinberg <me@rgrinberg.com>",
+          "timestamp": "2026-12-23T10:10:39+08:00",
+          "tree_id": "a8fe3985aa92862fb714db1e9b437534f7576b34",
+          "url": "https://github.com/ocaml/dune/commit/28dbea7591710e5537a31f4fa60fe85154a30de9"
+        },
+        "date": 1797992737097,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic build time (cold, Linux)",
+            "value": 51.97346502588666,
+            "unit": "seconds"
+          },
+          {
+            "name": "synthetic build time (warm, Linux)",
+            "value": 0.4491330683066666,
             "unit": "seconds"
           }
         ]
