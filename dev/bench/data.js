@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797991739496,
+  "lastUpdate": 1797991927247,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -528561,6 +528561,40 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic build time (warm, Linux)",
             "value": 0.4420184670933333,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "me@rgrinberg.com",
+            "name": "Rudi Grinberg",
+            "username": "rgrinberg"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "95095b8a9877e99a317092466e2d1f24e05c156c",
+          "message": "fix: run ocamlobjinfo in the environment of the context (#18732)\n\nSince #12533, ocamlobjinfo is run through an anonymous action that\nbypasses the super context, and thus with an empty environment. On\nWindows, the DLLs it depends on could then not be found through PATH.\nThis broke the build of implementations of installed virtual libraries,\nas well as the unused-libs alias.",
+          "timestamp": "2026-12-23T09:53:47+08:00",
+          "tree_id": "d9548ece44166d1ed84225c95db57bd258be8ab6",
+          "url": "https://github.com/ocaml/dune/commit/95095b8a9877e99a317092466e2d1f24e05c156c"
+        },
+        "date": 1797991926835,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic build time (cold, Linux)",
+            "value": 36.43610139576666,
+            "unit": "seconds"
+          },
+          {
+            "name": "synthetic build time (warm, Linux)",
+            "value": 0.3176375753666667,
             "unit": "seconds"
           }
         ]
