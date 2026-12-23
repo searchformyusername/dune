@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797994325561,
+  "lastUpdate": 1797994856631,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -745236,6 +745236,35 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic watch build time (warm, Linux)",
             "value": 2.364521527693334,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "alizter@gmail.com",
+            "name": "Ali Caglayan",
+            "username": "Alizter"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "9ba96bdf3b6a4a0e52a73449ce80f11208443b91",
+          "message": "refactor(pkg): do not open Pkg_common (#18766)\n\nQualify the uses of `Pkg_common` in `bin/pkg` (`lock.ml`, `outdated.ml`,\n`print_solver_env.ml`, `validate_lock_dir.ml`) instead of opening the\nmodule, so it is clear where each name comes from. No change in\nbehaviour.\n\n🤖 Generated with [Claude Code](https://claude.com/claude-code)",
+          "timestamp": "2026-12-23T02:47:55Z",
+          "tree_id": "7fa10b1fce48bed6b5ba7fa11a7eff978d054cbd",
+          "url": "https://github.com/ocaml/dune/commit/9ba96bdf3b6a4a0e52a73449ce80f11208443b91"
+        },
+        "date": 1797994465935,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic watch build time (warm, Linux)",
+            "value": 3.1243131745466663,
             "unit": "seconds"
           }
         ]
