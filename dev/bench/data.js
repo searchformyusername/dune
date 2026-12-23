@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797998066857,
+  "lastUpdate": 1798031584068,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -745362,6 +745362,35 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic watch build time (warm, Linux)",
             "value": 3.7232140199133332,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "me@rgrinberg.com",
+            "name": "Rudi Grinberg",
+            "username": "rgrinberg"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "12ab54f405595e0d8ed9bf5baa02cb5ab3daf2f6",
+          "message": "refactor(rpc): prune unused Procedures exports and use abort method (#18760)\n\nClean up unused `Dune_rpc.Private.Procedures` exports and avoid\nduplicating the `notify/abort` method name.\n\n- Drop unused `Procedures.Poll.Name.compare` and `Procedures.Poll.name`.\n- Remove the unused `declare_with_client` flag from\n`Procedures.Builtin.t` and build `all` / `declared_by_client` directly\nfrom `client_public`, `server_side`, and `client_polls`.\n- Export `Procedures.Server_side.abort_method` and use it in\n`Rpc.Server` instead of hardcoding `Method.Name.of_string\n\"notify/abort\"`.\n- Export `Method.Name.repr` and derive `Method.Name.to_dyn` from it.\n\nSigned-off-by: Rudi Grinberg <me@rgrinberg.com>",
+          "timestamp": "2026-12-23T21:06:09+08:00",
+          "tree_id": "0a517ce441c7ba6135e0254fc90c76f087223d00",
+          "url": "https://github.com/ocaml/dune/commit/12ab54f405595e0d8ed9bf5baa02cb5ab3daf2f6"
+        },
+        "date": 1798031295266,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic watch build time (warm, Linux)",
+            "value": 2.6648904006866663,
             "unit": "seconds"
           }
         ]
