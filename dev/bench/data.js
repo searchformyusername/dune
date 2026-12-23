@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798041939187,
+  "lastUpdate": 1798042128473,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -528969,6 +528969,40 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic build time (warm, Linux)",
             "value": 0.4639009632266667,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "alizter@gmail.com",
+            "name": "Ali Caglayan",
+            "username": "Alizter"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "28ef680123ca9137256116ac9d969c1fdd703248",
+          "message": "test(rule-plugins): reproduce internal error on protocol version mismatch (#18748)\n\nRecord that Dune raises an internal error when a rule plugin shares no\nversion of the `load-rules` RPC method with it, once per directory\ninvoking the plugin. This happens when running a recent Dune on a\ncheckout of Dune from before #18676, whose plugins are built from its\nown sources. It should be a user error located at the invocation.\n\n🤖 Generated with [Claude Code](https://claude.com/claude-code)\n\nSigned-off-by: Ali Caglayan <alizter@gmail.com>\nCo-authored-by: Claude Opus 5.6 <noreply@anthropic.com>",
+          "timestamp": "2026-12-23T23:08:59+08:00",
+          "tree_id": "c94b6c29310c64c73a549efb86428c56200c3d09",
+          "url": "https://github.com/ocaml/dune/commit/28ef680123ca9137256116ac9d969c1fdd703248"
+        },
+        "date": 1798042128057,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic build time (cold, Linux)",
+            "value": 36.90233236985333,
+            "unit": "seconds"
+          },
+          {
+            "name": "synthetic build time (warm, Linux)",
+            "value": 0.3294541232333334,
             "unit": "seconds"
           }
         ]
