@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798048871590,
+  "lastUpdate": 1798049103222,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -529003,6 +529003,40 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic build time (warm, Linux)",
             "value": 0.3294541232333334,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "alizter@gmail.com",
+            "name": "Ali Caglayan",
+            "username": "Alizter"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "c81c453bca757454a302dac1e686fea95cd3af5a",
+          "message": "fix(pkg): respect platform filters on dependencies in portable lockdirs (#18660)\n\nPortable lock directories strip platform-specific variables (`os`,\n`arch`, `os-family`, etc.) from `expanded_solver_variable_bindings` and\nstore them per platform in `solved_for_platforms`.\n\n`Package_universe.lock_dir_solver_env` previously only read\n`expanded_solver_variable_bindings`, so local package dependency filters\nlike `(depends (linux-tool (= :os linux)))` were evaluated without\nplatform variables and dropped even on matching platforms. This caused:\n\n- `dune pkg validate-lockdir` and `dune describe pkg\nlist-locked-dependencies` to reject valid portable lockdirs with\nunreachable-package errors.\n- `Expander.visible_packages` to omit platform-filtered dependencies,\nhiding their binaries from `%{bin:...}` and narrowed `PATH` lookups.\n- `Lock_dir.tool_group_tools` to drop platform-filtered tools in\nportable tool-group lockdirs.\n\n`Package_universe.lock_dir_solver_env` now extends the base\n`Solver_env.t` with the entry in `solved_for_platforms` matching\n`t.platform` (falling back to the base environment for non-portable\nlockdirs), and the existing reproducer in\n`portable-lockdirs-platform-filtered-dependency.t` now passes.",
+          "timestamp": "2026-12-23T16:07:17Z",
+          "tree_id": "78117c4fb30fca8f658cf34d9ad425c9ddb5ea27",
+          "url": "https://github.com/ocaml/dune/commit/c81c453bca757454a302dac1e686fea95cd3af5a"
+        },
+        "date": 1798049101761,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic build time (cold, Linux)",
+            "value": 44.20481759122,
+            "unit": "seconds"
+          },
+          {
+            "name": "synthetic build time (warm, Linux)",
+            "value": 0.3513041011133333,
             "unit": "seconds"
           }
         ]
