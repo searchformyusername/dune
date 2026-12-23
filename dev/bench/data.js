@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797997747258,
+  "lastUpdate": 1797998066857,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -528697,6 +528697,40 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic build time (warm, Linux)",
             "value": 0.4369329812666667,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "alizter@gmail.com",
+            "name": "Ali Caglayan",
+            "username": "Alizter"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "49c7ee0414bd29adaddf802f24ff6dc6e23d25d1",
+          "message": "refactor(pkg): check package management against the command workspace (#18762)\n\n`error_if_pkg_management_disabled` and\n`error_if_pkg_management_not_enabled` now take the `Workspace.t` that\nthe command has loaded instead of loading it themselves, so they are\nplain functions rather than fibers. `lock`, `outdated`, `search` and\n`validate-lockdir` still perform the check before doing any other work.\n\n🤖 Generated with [Claude Code](https://claude.com/claude-code)",
+          "timestamp": "2026-12-23T03:38:26Z",
+          "tree_id": "158230137b6be070c4debfd887f4540f53148adc",
+          "url": "https://github.com/ocaml/dune/commit/49c7ee0414bd29adaddf802f24ff6dc6e23d25d1"
+        },
+        "date": 1797998065657,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic build time (cold, Linux)",
+            "value": 62.02254170603334,
+            "unit": "seconds"
+          },
+          {
+            "name": "synthetic build time (warm, Linux)",
+            "value": 0.46369198278000007,
             "unit": "seconds"
           }
         ]
