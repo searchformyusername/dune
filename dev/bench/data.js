@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798038135376,
+  "lastUpdate": 1798039553550,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -745740,6 +745740,35 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic watch build time (warm, Linux)",
             "value": 3.730282390073333,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "guptakushagra002@gmail.com",
+            "name": "Kushagra Gupta",
+            "username": "KushagraGupta02"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "d4a94345526779864c698ed30269339ea6bfcf53",
+          "message": "test: show that overlapping executables are not reported (#18776)\n\nTest for #11518. Two executables without a `modules` field in one\ndirectory both claim every module. Dune does not report it like it does\nfor libraries, and `@check` fails with a missing `.cmi` error instead.\nThe same happens with a test and an executable.\n\nThe fix will follow in a separate PR.\n\nSigned-off-by: Kushagra Gupta <guptakushagra002@gmail.com>",
+          "timestamp": "2026-12-23T22:59:53+08:00",
+          "tree_id": "1526acb62aebc26472a45c30d84572f5d8d4327f",
+          "url": "https://github.com/ocaml/dune/commit/d4a94345526779864c698ed30269339ea6bfcf53"
+        },
+        "date": 1798039064552,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic watch build time (warm, Linux)",
+            "value": 3.74186572874,
             "unit": "seconds"
           }
         ]
