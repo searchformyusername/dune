@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797994112062,
+  "lastUpdate": 1797994325561,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -528629,6 +528629,40 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic build time (warm, Linux)",
             "value": 0.4491330683066666,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "alizter@gmail.com",
+            "name": "Ali Caglayan",
+            "username": "Alizter"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "8494a2994c11f0394b6ac75da71aa1ac0e9a7528",
+          "message": "test(windows): expect @unused-libs to find the DLLs of ocamlobjinfo (#18761)\n\n#18732 was merged after #18740, whose Windows test still expects\n`@unused-libs` to fail with `STATUS_DLL_NOT_FOUND`. Expect it to\nsucceed, and have the launcher create a file so that the test shows Dune\nreally started it.\n\n🤖 Generated with [Claude Code](https://claude.com/claude-code)",
+          "timestamp": "2026-12-23T02:39:39Z",
+          "tree_id": "329bfcee1904634280ba5b5cd8105cf121fbdc09",
+          "url": "https://github.com/ocaml/dune/commit/8494a2994c11f0394b6ac75da71aa1ac0e9a7528"
+        },
+        "date": 1797994325139,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic build time (cold, Linux)",
+            "value": 41.77569359448,
+            "unit": "seconds"
+          },
+          {
+            "name": "synthetic build time (warm, Linux)",
+            "value": 0.3483663900200001,
             "unit": "seconds"
           }
         ]
