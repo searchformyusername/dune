@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798036094978,
+  "lastUpdate": 1798036341518,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -528833,6 +528833,40 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic build time (warm, Linux)",
             "value": 0.35443172479333335,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "me@rgrinberg.com",
+            "name": "Rudi Grinberg",
+            "username": "rgrinberg"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "305be779ecc70ebee717fa304ee0420898d2e571",
+          "message": "fix(opam): pin intra-repo version constraints for dune-rpc and dune-site (#18750)\n\nFixes missing `(= :version)` constraints on intra-repo dependencies in\n`dune-project` (and regenerated `opam/*.opam`):\n- `dune-rpc`: pin `ocamlc-loc`, `ordering`, `dyn`, and `xdg` to `(=\n:version)` (`ocamlc-loc` and `xdg` were not transitively pinned by\n`stdune`), add `(>= 1.5.0)` on `csexp`, and align `pp` with `stdune`'s\n`(>= 2.0.0)`.\n- `dune-site`: pin `dune-build-info` with `(and :with-test (=\n:version))`.\n\nSigned-off-by: Rudi Grinberg <me@rgrinberg.com>",
+          "timestamp": "2026-12-23T22:19:58+08:00",
+          "tree_id": "bead5dc54876e7e9dccbc7a84c157f3a278e47f1",
+          "url": "https://github.com/ocaml/dune/commit/305be779ecc70ebee717fa304ee0420898d2e571"
+        },
+        "date": 1798036340052,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic build time (cold, Linux)",
+            "value": 47.70991023667333,
+            "unit": "seconds"
+          },
+          {
+            "name": "synthetic build time (warm, Linux)",
+            "value": 0.38902451589333337,
             "unit": "seconds"
           }
         ]
