@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798031817533,
+  "lastUpdate": 1798032566951,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -745425,6 +745425,35 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic watch build time (warm, Linux)",
             "value": 2.6648904006866663,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "me@rgrinberg.com",
+            "name": "Rudi Grinberg",
+            "username": "rgrinberg"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "8b8cb03dceb720d16eeae8b47dd0be990aeec284",
+          "message": "refactor(source): drop unused dune_digest dep and dead Import aliases (#18753)\n\nRemoves dead `module Digest = Digest` (and 12 unused `Dune_lang`\naliases) from `src/source/import.ml`, which masked the unused\n`dune_digest` dependency in `src/source/dune`.\n\nSigned-off-by: Rudi Grinberg <me@rgrinberg.com>",
+          "timestamp": "2026-12-23T21:18:43+08:00",
+          "tree_id": "a7507c2f06cbd36ca265673a30dc79b76a7d7ab8",
+          "url": "https://github.com/ocaml/dune/commit/8b8cb03dceb720d16eeae8b47dd0be990aeec284"
+        },
+        "date": 1798032078726,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic watch build time (warm, Linux)",
+            "value": 3.7685527709266666,
             "unit": "seconds"
           }
         ]
