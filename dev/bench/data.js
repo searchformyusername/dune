@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798032890866,
+  "lastUpdate": 1798035448967,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -745488,6 +745488,35 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic watch build time (warm, Linux)",
             "value": 3.7685527709266666,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "me@rgrinberg.com",
+            "name": "Rudi Grinberg",
+            "username": "rgrinberg"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "89df2e296a4d7aed07ca20e6b3270b579ea2c8fe",
+          "message": "refactor(predicate_lang): remove unused Glob.digest and dune_digest dep (#18749)\n\nRemoves dead `Predicate_lang.Glob.digest` (0 callers repo-wide), which\nuniquely pulled `dune_digest` and 13 transitive libraries\n(`blake3_mini`, `dune_scheduler`, `lev`, `memo`, `fiber`, etc.) into\n`predicate_lang`. Also drops redundant `dyn` (already re-exported by\n`stdune`) and regenerates `boot/libs.ml`.\n\nSigned-off-by: Rudi Grinberg <me@rgrinberg.com>",
+          "timestamp": "2026-12-23T22:10:16+08:00",
+          "tree_id": "2521181a81cf19fa2cf1cee7ff294a50c3b17c88",
+          "url": "https://github.com/ocaml/dune/commit/89df2e296a4d7aed07ca20e6b3270b579ea2c8fe"
+        },
+        "date": 1798035162837,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic watch build time (warm, Linux)",
+            "value": 2.65880024922,
             "unit": "seconds"
           }
         ]
