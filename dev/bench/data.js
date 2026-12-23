@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797986703266,
+  "lastUpdate": 1797987117074,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -744921,6 +744921,35 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic watch build time (warm, Linux)",
             "value": 3.14151512324,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "alizter@gmail.com",
+            "name": "Ali Caglayan",
+            "username": "Alizter"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "bccc747ff7c53336673cc875e53f6f8879b33b51",
+          "message": "test(exec): cover argument and environment refresh in watch mode (#18739)\n\nChange a `%{read:...}` dependency and an environment variable\nindependently during `dune exec --watch`. Check that nonzero exits do\nnot stop the watcher, a failed expansion prevents launch, and restoring\nthe missing file restarts the command with fresh arguments.",
+          "timestamp": "2026-12-23T00:36:18Z",
+          "tree_id": "4d84557da83389b6bd1d99e5e0951357d9130945",
+          "url": "https://github.com/ocaml/dune/commit/bccc747ff7c53336673cc875e53f6f8879b33b51"
+        },
+        "date": 1797986839874,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic watch build time (warm, Linux)",
+            "value": 2.6530088837666668,
             "unit": "seconds"
           }
         ]
