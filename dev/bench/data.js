@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798037814819,
+  "lastUpdate": 1798038135376,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -528901,6 +528901,40 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic build time (warm, Linux)",
             "value": 0.4274757672,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "me@rgrinberg.com",
+            "name": "Rudi Grinberg",
+            "username": "rgrinberg"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "8e36043140c9e47d9fca7cc7e6180b6d3b1ab80c",
+          "message": "feat(rule-plugins): add composable query API for directory and profile (#18711)\n\nAdd an applicative Query.t API to dune-rules-plugin (and re-export it in\ndune-rules-plugin-lwt) so rule plugins can query build metadata from\nDune\nduring rule generation and batch multiple queries into a single RPC\nrequest.\n\n- Add Dune_rules_plugin.Query with return, map, both, all, O.( let+ ) /\n( and+ ), directory, and profile, and add Request.query. Combined\nqueries\nare deduplicated and sent in one dune/rules-plugin/query RPC request;\npure\n  queries perform no RPC round-trip.\n- Bump dune/rules-plugin/load-rules to version 4 carrying a\nper-invocation\n  Invocation_id and evaluate incoming queries directly inside\nRule_plugin_runner.Registry.expand's Memo computation so Memo\ndependencies\n  (such as Per_context.profile) are tracked.\n\nSigned-off-by: Rudi Grinberg <me@rgrinberg.com>",
+          "timestamp": "2026-12-23T22:38:09+08:00",
+          "tree_id": "b6304d1c700c3af096fcf85b2541af9a6c4fe520",
+          "url": "https://github.com/ocaml/dune/commit/8e36043140c9e47d9fca7cc7e6180b6d3b1ab80c"
+        },
+        "date": 1798038133992,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic build time (cold, Linux)",
+            "value": 61.87845636040666,
+            "unit": "seconds"
+          },
+          {
+            "name": "synthetic build time (warm, Linux)",
+            "value": 0.46626270309333334,
             "unit": "seconds"
           }
         ]
