@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797987335997,
+  "lastUpdate": 1797990946802,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -744984,6 +744984,35 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic watch build time (warm, Linux)",
             "value": 2.6530088837666668,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "me@rgrinberg.com",
+            "name": "Rudi Grinberg",
+            "username": "rgrinberg"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "20077a6388753a5ba6a74ada3b538d1f4785d52e",
+          "message": "test(pkg): reproduce Code_error with (pkg enabled) and opam context (#18708)\n\nReproduces a `Code_error` when `(pkg enabled)` is configured alongside\nan `(opam ...)` context in `dune-workspace`: `Lock_dir.lock_dir_active`\nreturns `true` unconditionally under `(pkg enabled)`, and `Lock_dir.get`\nthen fails with `No lock dir path for context available`.\n\nSigned-off-by: Rudi Grinberg <me@rgrinberg.com>",
+          "timestamp": "2026-12-23T09:46:13+08:00",
+          "tree_id": "d554477964cf32444be26f8e60b4dbe5ddf6863b",
+          "url": "https://github.com/ocaml/dune/commit/20077a6388753a5ba6a74ada3b538d1f4785d52e"
+        },
+        "date": 1797990553481,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic watch build time (warm, Linux)",
+            "value": 3.129090721466667,
             "unit": "seconds"
           }
         ]
