@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798036888074,
+  "lastUpdate": 1798037165543,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -528867,6 +528867,40 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic build time (warm, Linux)",
             "value": 0.38902451589333337,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "guptakushagra002@gmail.com",
+            "name": "Kushagra Gupta",
+            "username": "KushagraGupta02"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "e6a5d044d56510d08546e56c40d7ed0fcf230024",
+          "message": "fix(rocq): reject rocq.theory under include_subdirs instead of crashing (#18717)\n\nA `rocq.theory` in a sub-directory of a directory with `(include_subdirs\nqualified)` made Dune raise an internal error (`Map.find_exn` in\n`Rocq_sources.directories`). This happens both when the parent has no\ntheory, as in the report, and when the parent has its own theory, as in\nzitrono's comment. Such a theory is now rejected with the error Dune\nalready gives for libraries and executables in that position, pointing\nat the stanza and suggesting `(include_subdirs no)`.\n\nThe first commit adds a cram test with both layouts that shows the\ninternal error, and the second commit turns it into the user error. The\ntest only runs in the Rocq CI job. I ran it locally with a stub `rocq`\non the PATH, since the error is raised before Rocq is called.\n\nFixes #16612\n\nSigned-off-by: Kushagra Gupta <guptakushagra002@gmail.com>",
+          "timestamp": "2026-12-23T22:25:22+08:00",
+          "tree_id": "6dad8a9977dca608d5d58195500425e2bfdc84d6",
+          "url": "https://github.com/ocaml/dune/commit/e6a5d044d56510d08546e56c40d7ed0fcf230024"
+        },
+        "date": 1798037163994,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic build time (cold, Linux)",
+            "value": 52.98368679702,
+            "unit": "seconds"
+          },
+          {
+            "name": "synthetic build time (warm, Linux)",
+            "value": 0.4274757672,
             "unit": "seconds"
           }
         ]
